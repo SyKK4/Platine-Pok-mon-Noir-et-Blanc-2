@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Noir et Blanc 2 – Checklist</title>
+  <style>
+    /* Reset simple */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Verdana', sans-serif;
+      background: linear-gradient(145deg, #000000, #ffffff);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      color: #ffffff;
+      background: linear-gradient(90deg, #333333, #000000);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+
+    header h1 {
+      font-size: 2em;
+    }
+
+    main {
+      flex: 1;
+      padding: 20px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .checklist {
+      background: linear-gradient(135deg, #111111, #333333);
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.5);
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      padding: 12px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      background: linear-gradient(90deg, #222222, #111111);
+    }
+
+    label:hover {
+      background: linear-gradient(90deg, #555555, #222222);
+      transform: translateX(5px);
+    }
+
+    input[type="checkbox"] {
+      margin-right: 15px;
+      transform: scale(1.4);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: linear-gradient(90deg, #000000, #333333);
+      color: #ffffff;
+      font-size: 0.9em;
+      margin-top: auto;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.5em;
+      }
+      label {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pokémon Noir et Blanc 2 – Checklist</h1>
+  </header>
+
+  <main>
+    <div class="checklist">
+      <label><input type="checkbox"> Choisir son starter</label>
+      <label><input type="checkbox"> Capturer 5 Pokémon différents</label>
+      <label><input type="checkbox"> Faire évoluer un Pokémon</label>
+      <label><input type="checkbox"> Avoir une équipe complète de 6 Pokémon</label>
+      <label><input type="checkbox"> Gagner la 1ère arène</label>
+
+      <label><input type="checkbox"> Obtenir 4 badges</label>
+      <label><input type="checkbox"> Avoir un Pokémon niveau 30</label>
+      <label><input type="checkbox"> Obtenir les 8 badges</label>
+
+      <label><input type="checkbox"> Battre N & Ghetsis</label>
+      <label><input type="checkbox"> Battre la Ligue Pokémon</label>
+
+      <label><input type="checkbox"> Capturer ton premier légendaire</label>
+      <label><input type="checkbox"> Battre Cynthia</label>
+      <label><input type="checkbox"> Gagner un tournoi au Pokémon World Tournament</label>
+      <label><input type="checkbox"> Finir un film à Pokéstar Studios</label>
+      <label><input type="checkbox"> Faire 10 victoires au Métro de Combat</label>
+
+      <label><input type="checkbox"> Voir 100 Pokémon</label>
+      <label><input type="checkbox"> Capturer 100 Pokémon</label>
+      <label><input type="checkbox"> Compléter le Pokédex régional</label>
+      <label><input type="checkbox"> Gagner 49 combats au Métro</label>
+      <label><input type="checkbox"> Battre les Boss du Métro</label>
+
+      <label><input type="checkbox"> Toutes les CT</label>
+      <label><input type="checkbox"> Tous les films + fins alternatives</label>
+      <label><input type="checkbox"> Galerie Concorde niveau max</label>
+      <label><input type="checkbox"> Compléter le Pokédex National (si possible offline)</label>
+      <label><input type="checkbox"> Pokémon niveau 100</label>
+      <label><input type="checkbox"> Obtenir 1 shiny</label>
+      <label><input type="checkbox"> Obtenir 1 shiny légendaire</label>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 – Checklist Pokémon Noir et Blanc 2
+  </footer>
+</body>
+</html>
+
+
+
